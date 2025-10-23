@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Isidro Marquez • Computational Engineering & Informatics</title>
+  <meta name="description" content="Portfolio of Isidro Marquez — Computational Engineering & Informatics | Modeling & Simulation. Projects, experience, autobiography, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            base: {
+              900: '#0b0b0c',
+              800: '#111113',
+              700: '#19191c',
+            },
+            accent: {
+              500: '#8b1d2c',
+              400: '#a1293a',
+              300: '#c23a4f'
+            },
+            muted: '#c8c8d0'
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,0.35)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root { color-scheme: dark; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    .glass { background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.08) }
+  </style>
+  <!-- Open Graph -->
+  <meta property="og:title" content="Isidro Marquez • Computational Engineering & Informatics" />
+  <meta property="og:description" content="Modeling & Simulation • AI-Integrated Engineering • Projects • Autobiography • Contact" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  
+  <script>
+    // Tiny helper to copy email/phone
+    function copy(text){ navigator.clipboard.writeText(text); const el=document.getElementById('copynote'); el.classList.remove('opacity-0'); clearTimeout(window.__ct); window.__ct=setTimeout(()=>el.classList.add('opacity-0'),1500); }
+  </script>
+</head>
+<body class="bg-base-900 text-white">
+  <!-- Notification -->
+  <div id="copynote" class="fixed top-4 left-1/2 -translate-x-1/2 px-4 py-2 rounded-full bg-accent-500 text-sm shadow-soft opacity-0 transition">Copied ✓</div>
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 glass">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="font-extrabold tracking-tight text-lg">ISIDRO<span class="text-accent-300">.</span></a>
+      <nav class="hidden md:flex gap-6 text-sm text-muted">
+        <a class="hover:text-white" href="#about">About</a>
+        <a class="hover:text-white" href="#autobiography">Autobiography</a>
+        <a class="hover:text-white" href="#experience">Experience</a>
+        <a class="hover:text-white" href="#projects">Projects</a>
+        <a class="hover:text-white" href="#skills">Skills</a>
+        <a class="hover:text-white" href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="inline-flex items-center gap-2 rounded-lg bg-accent-500 hover:bg-accent-400 px-3 py-2 text-sm font-semibold shadow-soft">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden>
+      <div class="absolute -top-20 -right-20 w-[36rem] h-[36rem] rounded-full blur-3xl opacity-20" style="background: radial-gradient(600px at 50% 50%, rgba(193,58,79,.45), transparent 80%);"></div>
+    </div>
+    <div class="mx-auto max-w-6xl px-4 py-20 md:py-28">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 text-xs text-muted mb-6">
+          <span class="w-2 h-2 rounded-full bg-accent-300"></span>
+          Phoenix, AZ • Northern Arizona University
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight">
+          Isidro Marquez
+        </h1>
+        <p class="mt-3 text-lg md:text-xl text-muted">Computational Engineering &amp; Informatics <span class="text-white">|</span> Modeling &amp; Simulation</p>
+        <p class="mt-6 text-muted max-w-2xl">I design and build computational solutions that connect data, models, and engineering systems. Interests include high‑performance computing, AI‑integrated engineering, and materials/space informatics.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#projects" class="rounded-lg bg-white/10 hover:bg-white/20 px-4 py-2 text-sm">View Projects</a>
+          <a href="#contact" class="rounded-lg bg-accent-500 hover:bg-accent-400 px-4 py-2 text-sm font-semibold shadow-soft">Let’s Connect</a>
+          <a href="mailto:im576@nau.edu" class="rounded-lg border border-white/15 hover:bg-white/10 px-4 py-2 text-sm">im576@nau.edu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 md:py-24 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4 grid md:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold">About</h2>
+        <p class="mt-4 text-muted leading-relaxed">I’m based in Phoenix, Arizona and studying at Northern Arizona University (expected Fall 2026, GPA 3.4). I’m first‑generation Mexican‑American and run a licensed hardscaping & landscaping company, Sonoran Horizon LLC. I enjoy building practical systems that blend computation, data, and engineering.</p>
+        <div class="mt-6 flex flex-wrap gap-2 text-xs text-muted">
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Computational Informatics</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Modeling & Simulation</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">HPC</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">AI‑assisted Engineering</span>
+          <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Materials/Space Informatics</span>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 md:p-8">
+        <h3 class="text-lg font-semibold">Education</h3>
+        <p class="mt-2 text-sm text-muted"><strong>Northern Arizona University</strong> — B.S. track in Software Engineering (Flagstaff, AZ)</p>
+        <ul class="mt-3 text-sm space-y-2 text-muted list-disc list-inside">
+          <li>Parallel Programming (C, OpenMP; GPU/CPU fundamentals)</li>
+          <li>Software Testing (safety/security‑critical systems)</li>
+          <li>Database Systems (SQL, relational modeling)</li>
+          <li>Computer Networks, Data Structures, Web Programming II</li>
+        </ul>
+        <div class="mt-4 text-xs text-muted">NAU • Fall 2026 (expected)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Autobiography -->
+  <section id="autobiography" class="py-16 md:py-24 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Autobiography</h2>
+      <div class="mt-6 glass rounded-2xl p-6 md:p-8">
+        <p class="text-muted leading-relaxed">
+          I am a first-generation Mexican-American born and raised in Phoenix, Arizona. Growing up, I witnessed the challenges and resilience of my family as they built their lives through hard work, persistence, and self-determination. Those experiences shaped my values of independence, leadership, and a relentless drive to create opportunity—not only for myself but for others.
+        </p>
+        <p class="text-muted leading-relaxed mt-4">
+          Today, I am pursuing a Bachelor of Science in Software Engineering at Northern Arizona University, where I’ve developed a strong foundation in computing, data analysis, and engineering systems. My academic interests naturally gravitated toward areas where computation meets discovery—fields like modeling, simulation, high-performance computing, and scientific informatics. These disciplines allow me to blend creativity and precision, transforming raw data into insight and design into innovation.
+        </p>
+        <p class="text-muted leading-relaxed mt-4">
+          Outside of academia, I am the founder of <strong>Sonoran Horizon LLC</strong>, a licensed hardscaping and landscaping company that serves both residential and commercial projects throughout Arizona. Running my own business has taught me how to lead teams, manage projects, and solve complex problems in real time. From scheduling and logistics to client communication and field operations, I’ve learned to balance precision with adaptability—skills that mirror the mindset of an engineer.
+        </p>
+        <p class="text-muted leading-relaxed mt-4">
+          In the summer of 2025, I attended an Astroinformatics Bootcamp, where I collaborated with a PhD researcher to develop a large language model designed to classify asteroid activity using massive image datasets collected from global satellite systems. The project introduced me to the intersection of AI, computation, and scientific research, deepening my interest in applying computational methods to real-world problems—from space data analysis to material modeling and national security engineering.
+        </p>
+        <p class="text-muted leading-relaxed mt-4">
+          As I continue my academic and professional journey, I am motivated by the idea of contributing to large-scale research that blends data, computation, and engineering to solve challenges that matter—whether they involve the cosmos, the structure of materials, or the systems that support human progress. My goal is to grow into a professional who bridges technical innovation and human purpose, using computation as a tool for understanding and advancement.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-16 md:py-24 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Experience</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <article class="glass rounded-2xl p-6">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="font-semibold">Astroinformatics Bootcamp • Research Collaboration</h3>
+            <span class="text-xs text-muted">Summer 2025</span>
+          </div>
+          <p class="mt-2 text-sm text-muted">Worked with a PhD researcher on an LLM connected to ~1M asteroid images to classify active vs non‑active bodies. Designed training/validation and analysis workflows; presented results to domain scientists.</p>
+          <ul class="mt-3 text-sm text-muted list-disc list-inside space-y-1">
+            <li>Large‑scale data handling • AI integration • Scientific presentation</li>
+            <li>Performance awareness and parallelism fundamentals</li>
+          </ul>
+        </article>
+        <article class="glass rounded-2xl p-6">
+          <div class="flex items-center justify-between gap-4">
+            <h3 class="font-semibold">Founder & Licensed Contractor • Sonoran Horizon LLC</h3>
+            <span class="text-xs text-muted">2020 — Present</span>
+          </div>
+          <p class="mt-2 text-sm text-muted">Operate a hardscaping/landscaping company serving residential and commercial projects. Lead budgeting, procurement, and team coordination; develop pragmatic systems and processes.</p>
+          <ul class="mt-3 text-sm text-muted list-disc list-inside space-y-1">
+            <li>Leadership • Project management • Client communication</li>
+            <li>Operations design • Quality and safety focus</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 md:py-24 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Selected Projects</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <article class="glass rounded-2xl p-6 flex flex-col">
+          <h3 class="font-semibold">TCP Variant Fairness (ns‑3)</h3>
+          <p class="mt-2 text-sm text-muted">C++ network simulation analyzing cwnd behavior and fairness between NewReno and Cubic; Python plots for time‑series metrics.</p>
+          <div class="mt-auto pt-3 text-xs text-muted">C++ • ns‑3 • Python</div>
+        </article>
+        <article class="glass rounded-2xl p-6 flex flex-col">
+          <h3 class="font-semibold">CampusFuel Web App</h3>
+          <p class="mt-2 text-sm text-muted">Student‑focused nutrition tracker with cost calculator and accounts. Built with Node.js/Express, PostgreSQL, EJS templating.</p>
+          <div class="mt-auto pt-3 text-xs text-muted">Node.js • Express • PostgreSQL • EJS</div>
+        </article>
+        <article class="glass rounded-2xl p-6 flex flex-col">
+          <h3 class="font-semibold">Parallel Programming Labs</h3>
+          <p class="mt-2 text-sm text-muted">Implemented shared‑memory/OpenMP solutions; explored performance, scalability, and algorithmic trade‑offs.</p>
+          <div class="mt-auto pt-3 text-xs text-muted">C • OpenMP • Performance</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 md:py-24 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Skills</h2>
+      <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="glass rounded-xl p-4 text-sm text-muted">C, C++, Python, Java, SQL, JavaScript</div>
+        <div class="glass rounded-xl p-4 text-sm text-muted">Node.js, Express, PostgreSQL, EJS</div>
+        <div class="glass rounded-xl p-4 text-sm text-muted">Linux, Git, ns‑3, OpenMP</div>
+        <div class="glass rounded-xl p-4 text-sm text-muted">Modeling & Simulation, Data Analysis</div>
+        <div class="glass rounded-xl p-4 text-sm text-muted">HPC fundamentals, AI‑assisted workflows</div>
+        <div class="glass rounded-xl p-4 text-sm text-muted">Communication, leadership, project ops</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 md:py-24 border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="glass rounded-2xl p-6 md:p-10">
+        <h2 class="text-2xl md:text-3xl font-bold">Contact</h2>
+        <p class="mt-3 text-muted">Open to internships and collaborations in computational engineering, modeling & simulation, and data‑driven systems.</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-4 text-sm">
+          <button onclick="copy('im576@nau.edu')" class="glass rounded-xl p-4 text-left hover:bg-white/10">📧 im576@nau.edu <span class="ml-2 text-xs text-muted">(tap to copy)</span></button>
+          <button onclick="copy('(623) 277-8285')" class="glass rounded-xl p-4 text-left hover:bg-white/10">📱 (623) 277-8285 <span class="ml-2 text-xs text-muted">(tap to copy)</span></button>
+          <a href="https://www.linkedin.com/in/isidro-marquez-3830462b3" target="_blank" class="glass rounded-xl p-4 hover:bg-white/10">🔗 linkedin.com/in/isidro-marquez-3830462b3</a>
+          <div class="glass rounded-xl p-4">📍 Phoenix, Arizona</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-xs text-muted border-t border-white/10">
+    <div class="mx-auto max-w-6xl px-4">© <span id="yr"></span> Isidro Marquez. Built with Tailwind.
+    </div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear()</script>
+</body>
+</html>
